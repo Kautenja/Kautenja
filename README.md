@@ -18,10 +18,10 @@ Through [Arhythmetic Units](https://arhythmetic-units.com/), I build open-source
 
 | Project | What it does | Software archive |
 | --- | --- | --- |
-| [Fourier](https://github.com/Arhythmetic-Units/Fourier) | Analyzes and visualizes audio spectra in real time in VCV Rack. | [![Fourier DOI 10.5281/zenodo.25516967](https://zenodo.org/badge/DOI/10.5281/zenodo.25516967.svg)](https://doi.org/10.5281/zenodo.25516967) |
-| [RackNES](https://github.com/Arhythmetic-Units/RackNES) | Turns an NES emulator into a voltage-controlled instrument for VCV Rack. | [![RackNES DOI 10.5281/zenodo.25516969](https://zenodo.org/badge/DOI/10.5281/zenodo.25516969.svg)](https://doi.org/10.5281/zenodo.25516969) |
-| [NES-py](https://github.com/Kautenja/nes-py) | Exposes a native C++ NES emulator through Python and Gymnasium. | [![NES-py DOI 10.5281/zenodo.25517442](https://zenodo.org/badge/DOI/10.5281/zenodo.25517442.svg)](https://doi.org/10.5281/zenodo.25517442) |
-| [Super Mario Bros for OpenAI Gym](https://github.com/Kautenja/gym-super-mario-bros) | Provides Gymnasium environments for reproducible reinforcement learning experiments. | [![Super Mario Bros for OpenAI Gym DOI 10.5281/zenodo.25517374](https://zenodo.org/badge/DOI/10.5281/zenodo.25517374.svg)](https://doi.org/10.5281/zenodo.25517374) |
-| [Limit Order Book](https://github.com/Kautenja/limit-order-book) | Matches orders by price and time priority in C++, with C and Python interfaces. | [![Limit Order Book DOI 10.5281/zenodo.25516965](https://zenodo.org/badge/DOI/10.5281/zenodo.25516965.svg)](https://doi.org/10.5281/zenodo.25516965) |
+| [Fourier](https://github.com/Arhythmetic-Units/Fourier) | Analyzes and visualizes audio spectra in real time in VCV Rack. | [![Fourier DOI 10.5281/zenodo.25516967](badges/25516967.svg)](https://doi.org/10.5281/zenodo.25516967) |
+| [RackNES](https://github.com/Arhythmetic-Units/RackNES) | Turns an NES emulator into a voltage-controlled instrument for VCV Rack. | [![RackNES DOI 10.5281/zenodo.25516969](badges/25516969.svg)](https://doi.org/10.5281/zenodo.25516969) |
+| [NES-py](https://github.com/Kautenja/nes-py) | Exposes a native C++ NES emulator through Python and Gymnasium. | [![NES-py DOI 10.5281/zenodo.25517442](badges/25517442.svg)](https://doi.org/10.5281/zenodo.25517442) |
+| [Super Mario Bros for OpenAI Gym](https://github.com/Kautenja/gym-super-mario-bros) | Provides Gymnasium environments for reproducible reinforcement learning experiments. | [![Super Mario Bros for OpenAI Gym DOI 10.5281/zenodo.25517374](badges/25517374.svg)](https://doi.org/10.5281/zenodo.25517374) |
+| [Limit Order Book](https://github.com/Kautenja/limit-order-book) | Matches orders by price and time priority in C++, with C and Python interfaces. | [![Limit Order Book DOI 10.5281/zenodo.25516965](badges/25516965.svg)](https://doi.org/10.5281/zenodo.25516965) |
 
 If you use Fourier or RackNES in research, please cite the corresponding report above.
