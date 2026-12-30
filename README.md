@@ -4,13 +4,13 @@
 
 I lead Identity Solutions at [Sensory](https://sensory.com/), where I work on speaker verification, speech recognition, and embedded machine learning. I earned my PhD in Computer Science and Software Engineering at Auburn University.
 
-Through [Arhythmetic Units](https://arhythmetic-units.com/), I build open-source audio tools and musical instruments. My recent work explores how to spread spectral analysis across audio callbacks and how to play an NES emulator with control voltages.
+Through [Arhythmetic Units](https://arhythmetic-units.com/), I build open-source audio tools and musical instruments. I developed **CoopFFT** to spread the work of real-time spectral analysis across successive audio samples. With **RackNES**, I explore how to play an NES emulator as a musical instrument using control voltages.
 
 [LinkedIn](https://www.linkedin.com/in/kautenja/) · [ORCID](https://orcid.org/0000-0002-5703-4696) · [Google Scholar](https://scholar.google.com/citations?user=VKojN3oAAAAJ) · [Zenodo](https://zenodo.org/search?q=metadata.creators.person_or_org.name:%22Kauten,+Christian%22) · [Research](https://arhythmetic-units.com/research/)
 
 ## Selected research
 
-- **2026** · [Scheduling FFT-Based Spectral Analysis in the Audio Processing Loop](https://arhythmetic-units.com/research/coopfft/) — Draft technical report
+- **2026** · [CoopFFT: Bounded-Work Scheduling for FFT-Based Spectral Analysis in Real-Time Audio](https://arxiv.org/abs/2612.45562) — arXiv preprint
 - **2026** · [RackNES: A Voltage-Controlled NES Emulator as a Musical Instrument](https://arhythmetic-units.com/research/racknes/) — Technical report with Lejandra Matos-Rodríguez
 - **2021** · [Applications of Computer Vision for the Improvement of Autonomous Vehicle Design](https://etd.auburn.edu/handle/10415/7878) — PhD dissertation, Auburn University
 
@@ -24,4 +24,4 @@ Through [Arhythmetic Units](https://arhythmetic-units.com/), I build open-source
 | [Super Mario Bros for OpenAI Gym](https://github.com/Kautenja/gym-super-mario-bros) | Provides Gymnasium environments for reproducible reinforcement learning experiments. | [![Super Mario Bros for OpenAI Gym DOI 10.5281/zenodo.25517374](badges/25517374.svg)](https://doi.org/10.5281/zenodo.25517374) |
 | [Limit Order Book](https://github.com/Kautenja/limit-order-book) | Matches orders by price and time priority in C++, with C and Python interfaces. | [![Limit Order Book DOI 10.5281/zenodo.25516965](badges/25516965.svg)](https://doi.org/10.5281/zenodo.25516965) |
 
-If you use Fourier or RackNES in research, please cite the corresponding report above.
+If you use Fourier or RackNES in research, please cite the corresponding paper above.
